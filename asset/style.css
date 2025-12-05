@@ -1,0 +1,188 @@
+body{
+    background-image: url('./images/landscape_comp\ \(1\).jpeg');
+    background-size: cover;      
+    background-position: center;               
+    height: 100vh;
+}
+#zone-jeu {
+    background-color: rgba(255, 255, 255, 0.3); 
+    border-radius: 15px;
+    padding: 20px;
+    width: 800px;
+    height: 500px;
+    margin-top: 5rem;
+    margin-left: auto;
+    margin-right: auto;
+    backdrop-filter: blur(5px); 
+    box-shadow: 0 0 10px rgba(0,0,0,0.2); 
+    color: #000;
+    display: flex;
+    flex-direction: row;
+}
+/*====== zone doite ======*/
+#zone-droite {
+    text-align: center;
+    bottom: 20px;
+    width: 400px;
+    justify-content: center;
+    
+    
+}
+
+#teteTravis:active {
+    transform: scale(1.1) rotate(10deg);
+
+}
+
+#ligneTitre {
+    display: flex;
+    justify-content: center; 
+    gap: 20px;
+}
+
+#teteTravis {
+    width: 300px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+}
+
+/*====== zone gauche ======*/
+#zone-gauche {
+    text-align: center;
+    bottom: 20px;
+    width: 400px;
+    justify-content: center;
+    
+}
+
+#boutton {
+    padding: 10px 20px;
+    font-size: 16px;
+    
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(156, 4, 250, 0.627);
+    color: rgb(28, 3, 43);
+    cursor: pointer;
+}
+#boutton.clicked {
+    color: white;
+    background-color: rgba(147, 56, 203, 0.627);
+    transform: scale(1.2);
+}
+
+#ligneBasDePage {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+
+/*===== Ajout curseur =====*/
+
+#ajoutCurseur {
+    background-color: rgba(157, 0, 255, 0.351);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 10px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    
+    display: grid;
+    
+    grid-template-areas: "TravisCurseur TitreCurseur nombreCurseur"
+                         "TravisCurseur lignePrixCurseur nombreCurseur";
+}
+
+#titreCurseur {
+    font-size: 1.25rem;
+    grid-area: TitreCurseur;
+    font-weight: bold;
+}
+
+#TravisCurseur {
+    width: 80px;
+    grid-area: TravisCurseur;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+#TravisCurseur img {
+    width: 100%;}
+
+#lignePrixCurseur {
+    display: flex;
+    justify-content: center;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    gap: 20px;
+    grid-area: lignePrixCurseur;
+}
+
+#nombreCurseur {
+    grid-area: nombreCurseur;
+    font-size: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*===== Amélioration clic =====*/
+
+#ameliorationClic {
+    background-color: rgba(157, 0, 255, 0.351);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 10px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    display: grid;
+    grid-template-areas: "PickaxeSouris titreSouris niveauSouris"
+                         "PickaxeSouris lignePrixSouris niveauSouris";
+}
+
+#lignePrixSouris {
+    display: flex;
+    justify-content: center; 
+    gap: 20px;
+}
+#titreSouris {
+    grid-area: titreSouris;
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+#PickaxeSouris {
+    width: 80px;
+    grid-area: PickaxeSouris;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+#PickaxeSouris img {
+    width: 100%;
+}
+#niveauSouris {
+    grid-area: niveauSouris;
+    font-size: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+/*==== Classes de shop ====*/
+
+.shopDisponible {
+    cursor: pointer;
+    background-color: rgba(157, 0, 255, 0.627) !important;
+    color : rgb(79, 0, 125);
+
+}
+
+
+
